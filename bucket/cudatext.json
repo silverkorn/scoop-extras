@@ -1,16 +1,16 @@
 {
-    "version": "1.242.1.2",
+    "version": "1.242.1.4",
     "description": "Text editor",
     "homepage": "http://uvviewsoft.com/cudatext/",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://sourceforge.net/projects/cudatext/files/release/1.242.1.2/cudatext-windows-amd64-1.242.1.2.zip",
-            "hash": "sha1:dacf6f1ab645515beea26433db48d1dac331f6cc"
+            "url": "https://sourceforge.net/projects/cudatext/files/release/1.242.1.4/cudatext-windows-amd64-1.242.1.4.zip",
+            "hash": "sha1:8f3da1248cc74df17ea4056eba13ce2a9316bee7"
         },
         "32bit": {
-            "url": "https://sourceforge.net/projects/cudatext/files/release/1.242.1.2/cudatext-windows-i386-1.242.1.2.zip",
-            "hash": "sha1:289e8cdec1f9ade6ff0b029de448e2dbd0098fcb"
+            "url": "https://sourceforge.net/projects/cudatext/files/release/1.242.1.4/cudatext-windows-i386-1.242.1.4.zip",
+            "hash": "sha1:99b903d9dfa39a5052e7fb34bac45138744ebaed"
         }
     },
     "bin": "cudatext.exe",
